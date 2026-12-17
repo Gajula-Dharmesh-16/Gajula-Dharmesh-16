@@ -8,7 +8,7 @@
 
 ## About Me
 
-I am a Bachelor of Computer Applications graduate who is currently pursuing an MCA. I enjoy building data-driven projects with Python, SQL and Power BI, and I have hands-on internship experience in AWS cloud computing and Python full stack development. I am looking for a fresher role in software or IT where I can learn fast and contribute.
+I am a Bachelor of Computer Applications graduate who is currently pursuing an MCA, with a strong interest in Python, SQL and data analytics. I completed internships where I learned AWS cloud services and Python full stack basics. On my own, I have built Power BI dashboards on cloud services and cybersecurity data, designed a SQL Server database, and created Python projects with Flask and PYODBC. I am looking for a fresher role in software or data analytics where I can keep learning and contribute.
 
 ## Skills
 
@@ -34,12 +34,13 @@ I am a Bachelor of Computer Applications graduate who is currently pursuing an M
 - [Cloud Services Analytics Dashboard](https://github.com/Gajula-Dharmesh-16/cloud-services-powerbi-dashboard): a Power BI dashboard on cloud service usage, revenue, subscriptions and API performance.
 - [MS SQL Server Database Design](https://github.com/Gajula-Dharmesh-16/MSSql-Database-Design): a database design project covering tables, constraints, joins, views, indexes and real-world queries.
 - [Python and SQL Server CRUD](https://github.com/Gajula-Dharmesh-16/python-pyodbc-sqlserver-crud): a Python application connected to SQL Server using PYODBC.
-- [AI Chatbot Pro](https://github.com/Gajula-Dharmesh-16/AI_Chatbot_Pro): a chatbot built with Flask, HTML, CSS and JavaScript.
+- [Library Management System](https://github.com/Gajula-Dharmesh-16/Library_Management_System): a Flask web app to add, search, issue and return books.
+- [AI Chatbot Pro](https://github.com/Gajula-Dharmesh-16/AI_Chatbot_Pro): a keyword-based chatbot built with Flask, HTML, CSS and JavaScript.
 
 ## Experience
 
-- **AWS Cloud Computing Intern**, Reshapp Software Solutions (Jan 2025 - Mar 2025): worked with EC2, VPC, IAM, S3 and RDS.
-- **Full Stack Python Developer Intern**, Karthikeya Software Solutions (Jun 2024 - Sep 2024): worked with Python, SQL, HTML and CSS, including CRUD operations and database queries.
+- **AWS Cloud Computing Intern**, Reshapp Software Solutions (Jan 2025 - Mar 2025): learned core AWS services including EC2, VPC, IAM, S3 and RDS through instructor-led sessions, and practised basic setup tasks on my own system.
+- **Full Stack Python Developer Intern**, Karthikeya Software Solutions (Jun 2024 - Sep 2024): learned Python, SQL, HTML and CSS, and practised CRUD operations and database queries through hands-on assignments.
 
 ## Education and Certifications
 
