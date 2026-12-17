@@ -8,7 +8,7 @@
 
 ## About Me
 
-I am a Bachelor of Computer Applications graduate who is currently pursuing an online MCA. I enjoy building data-driven projects with Python, SQL and Power BI, and I have hands-on internship experience in AWS cloud computing and Python full stack development. I am looking for a fresher role in software or IT where I can learn fast and contribute.
+I am a Bachelor of Computer Applications graduate who is currently pursuing an MCA. I enjoy building data-driven projects with Python, SQL and Power BI, and I have hands-on internship experience in AWS cloud computing and Python full stack development. I am looking for a fresher role in software or IT where I can learn fast and contribute.
 
 ## Skills
 
@@ -43,7 +43,7 @@ I am a Bachelor of Computer Applications graduate who is currently pursuing an o
 
 ## Education and Certifications
 
-- BCA, Rayalaseema University (CGPA 8.09), and currently pursuing an online MCA.
+- BCA, Rayalaseema University (CGPA 8.09), and currently pursuing an MCA.
 - AI for Everyone (IBM), SQL Using AI Workshop, Python Full Stack Certification (LiveTech), Data Analytics Certification (Metvy).
 
 ## Let's Connect
